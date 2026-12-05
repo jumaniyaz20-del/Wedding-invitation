@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Абдижалил & Нураида | Wedding Invitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- АЧЫЛУУЧУ КОНВЕРТ -->
+<div class="intro" id="intro">
+    <div class="envelope">
+        <p class="eyebrow">YOU ARE INVITED</p>
+        <div class="heart">♥</div>
+        <h1>Wedding Invitation</h1>
+        <p class="envelope-names">Абдижалил & Нураида</p>
+        <button id="openInvitation">ЧАКЫРУУНУ АЧУУ</button>
+    </div>
+</div>
+
+<main id="mainContent">
+
+    <!-- БАШКЫ БЕТ -->
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">БИЗДИН ҮЙЛӨНҮҮ ТОЮБУЗГА</p>
+
+            <h1>
+                Абдижалил
+                <span>&</span>
+                Нураида
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <p class="hero-date">29 ДЕКАБРЬ 2026</p>
+            <p class="hero-subtitle">
+                Сиздерди кубанычтуу күнүбүзгө күтөбүз
+            </p>
+        </div>
+
+        <div class="scroll-down">↓</div>
+    </header>
+
+    <!-- ЧАКЫРУУ -->
+    <section class="welcome reveal">
+        <p class="eyebrow">УРМАТТУУ КОНОКТОР!</p>
+
+        <h2>Бул өзгөчө күнү<br>биз менен болуңуздар</h2>
+
+        <div class="ornament">❦</div>
+
+        <p class="welcome-text">
+            Жашообуздагы эң маанилүү күндөрдүн биринде
+            сиздердин катышууңуздар биз үчүн чоң кубаныч.
+            Сиздерди үйлөнүү тоюбузга чакырабыз!
+        </p>
+
+        <h3 class="script-name">Абдижалил & Нураида</h3>
+    </section>
+
+    <!-- ТОЙДУН ДАТАСЫ -->
+    <section class="date-section reveal">
+        <p class="eyebrow">SAVE THE DATE</p>
+
+        <h2>Биздин өзгөчө күн</h2>
+
+        <div class="date-card">
+            <p class="month">ДЕКАБРЬ</p>
+            <div class="big-date">29</div>
+            <div class="date-line"></div>
+            <p class="year">2026</p>
+            <p class="day-name">ШАЙКЕШ КҮНҮ</p>
+        </div>
+
+        <h3>Тойго чейин калган убакыт</h3>
+
+        <div class="timer">
+            <div>
+                <strong id="days">00</strong>
+                <span>КҮН</span>
+            </div>
+
+            <div>
+                <strong id="hours">00</strong>
+                <span>СААТ</span>
+            </div>
+
+            <div>
+                <strong id="minutes">00</strong>
+                <span>МҮНӨТ</span>
+            </div>
+
+            <div>
+                <strong id="seconds">00</strong>
+                <span>СЕКУНД</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- КАЛЕНДАРЬ -->
+    <section class="calendar-section reveal">
+        <p class="eyebrow">CALENDAR</p>
+
+        <h2>Декабрь 2026</h2>
+
+        <div class="calendar-card">
+            <div class="weekdays">
+                <span>Дш</span>
+                <span>Шш</span>
+                <span>Шр</span>
+                <span>Бш</span>
+                <span>Жм</span>
+                <span>Иш</span>
+                <span>Жк</span>
+            </div>
+
+            <div class="days" id="calendarDays"></div>
+        </div>
+
+        <p class="calendar-note">
+            ♥ 29-декабрь — Биздин үйлөнүү тоюбуз ♥
+        </p>
+    </section>
+
+    <!-- ЛОКАЦИЯ -->
+    <section class="location-section reveal">
+        <p class="eyebrow">WEDDING LOCATION</p>
+
+        <h2>Той өтүүчү жер</h2>
+
+        <div class="location-card">
+            <div class="location-icon">⌖</div>
+
+            <h3>Сумая Гранд</h3>
+            <p>Кызыл-Кыя шаары</p>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Sumaya+Grand+Kyzyl-Kiya"
+                target="_blank"
+                class="gold-button">
+                ЛОКАЦИЯНЫ КӨРҮҮ
+            </a>
+        </div>
+    </section>
+
+    <!-- КОНОКТОРДУН ЖООБУ -->
+    <section class="rsvp-section reveal">
+        <p class="eyebrow">RSVP</p>
+
+        <h2>Сиз тойго келесизби?</h2>
+
+        <div class="ornament">❦</div>
+
+        <div class="rsvp-card">
+            <p class="rsvp-description">
+                Катышууңузду алдын ала билдирип коюңуз.
+                Сиздин жообуңуз биз үчүн маанилүү!
+            </p>
+
+            <form id="rsvpForm">
+
+                <label for="guestName">Атыңыз жана фамилияңыз</label>
+
+                <input
+                    type="text"
+                    id="guestName"
+                    placeholder="Толук аты-жөнүңүз"
+                    required
+                    maxlength="80"
+                >
+
+                <label for="attendance">Сиздин жообуңуз</label>
+
+                <select id="attendance" required>
+                    <option value="">Жообуңузду тандаңыз</option>
+
+                    <option value="Ооба, мен тойго барам ❤️">
+                        ❤️ Ооба, мен барам
+                    </option>
+
+                    <option value="Тилекке каршы, бара албайм">
+                        Тилекке каршы, бара албайм
+                    </option>
+                </select>
+
+                <label for="guestMessage">
+                    Каалоо-тилегиңиз (милдеттүү эмес)
+                </label>
+
+                <textarea
+                    id="guestMessage"
+                    placeholder="Каалоо-тилегиңизди жазыңыз..."
+                    maxlength="500"
+                ></textarea>
+
+                <button type="submit" class="gold-button submit-button">
+                    ЖООПТУ ЖӨНӨТҮҮ ♥
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- АКЫРКЫ БӨЛҮМ -->
+    <section class="final-section reveal">
+        <div class="ornament">❦</div>
+
+        <h2>
+            Сиздерди<br>
+            чыдамсыздык менен күтөбүз!
+        </h2>
+
+        <h3 class="script-name">
+            Абдижалил & Нураида
+        </h3>
+
+        <p>29.12.2026</p>
+    </section>
+
+    <footer>
+        MADE WITH LOVE ♥
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

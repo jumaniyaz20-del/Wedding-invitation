@@ -1,0 +1,553 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cream: #f8f4ed;
+    --gold: #ae8955;
+    --dark: #514333;
+    --light-gold: #dfc69e;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'Cormorant Garamond', serif;
+    overflow-x: hidden;
+}
+
+/* КОНВЕРТ */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: #e9dfd0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1s, visibility 1s;
+}
+
+.intro.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.envelope {
+    width: 85%;
+    max-width: 420px;
+    padding: 60px 25px;
+    text-align: center;
+    background: #fffdf8;
+    border: 1px solid var(--light-gold);
+    box-shadow: 0 15px 50px #71533320;
+    animation: envelopeShow 1.5s ease;
+}
+
+@keyframes envelopeShow {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+.heart {
+    font-size: 35px;
+    color: var(--gold);
+    margin: 25px;
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.envelope h1 {
+    font-size: 35px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.envelope-names {
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+    color: var(--gold);
+    margin: 20px 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+#openInvitation {
+    background: var(--gold);
+    color: white;
+    border: none;
+    padding: 15px 28px;
+    letter-spacing: 3px;
+    font-size: 10px;
+    transition: .3s;
+}
+
+#openInvitation:hover {
+    background: var(--dark);
+}
+
+/* БАШКЫ БЕТ */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+
+    background:
+        linear-gradient(#20190e66, #20190e66),
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600')
+        center/cover;
+
+    color: white;
+}
+
+.hero-content {
+    animation: appear 2s ease;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 12vw, 105px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 30px 0;
+}
+
+.hero h1 span {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    color: var(--light-gold);
+}
+
+.hero .eyebrow {
+    color: #f0d9b4;
+}
+
+.gold-line {
+    width: 90px;
+    height: 1px;
+    background: var(--light-gold);
+    margin: 25px auto;
+}
+
+.hero-date {
+    letter-spacing: 5px;
+    font-size: 16px;
+}
+
+.hero-subtitle {
+    margin-top: 25px;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 25px;
+    font-size: 30px;
+    animation: floating 2s infinite;
+}
+
+@keyframes floating {
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* БӨЛҮМДӨР */
+
+section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: clamp(42px, 7vw, 60px);
+    color: var(--gold);
+    margin: 20px 0 35px;
+}
+
+.ornament {
+    font-size: 40px;
+    color: var(--gold);
+    margin: 25px;
+}
+
+.welcome {
+    max-width: 750px;
+    margin: auto;
+}
+
+.welcome-text {
+    max-width: 560px;
+    margin: auto;
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+.script-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    font-weight: 400;
+    color: var(--gold);
+    margin-top: 35px;
+}
+
+/* ДАТА */
+
+.date-section {
+    background: #eee5d8;
+}
+
+.date-card {
+    max-width: 330px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #fffdf9;
+    border: 1px solid var(--light-gold);
+}
+
+.month {
+    letter-spacing: 5px;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.big-date {
+    font-size: 110px;
+    font-weight: 300;
+    line-height: 1.2;
+    color: var(--gold);
+}
+
+.date-line {
+    width: 80px;
+    height: 1px;
+    background: var(--light-gold);
+    margin: 10px auto;
+}
+
+.year, .day-name {
+    letter-spacing: 5px;
+    margin: 12px;
+}
+
+.day-name {
+    color: var(--gold);
+    font-size: 12px;
+}
+
+.date-section h3 {
+    font-weight: 400;
+    font-size: 24px;
+}
+
+/* ТАЙМЕР */
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.timer div {
+    min-width: 70px;
+    padding: 15px 8px;
+    border: 1px solid var(--light-gold);
+    background: #fffdf9;
+}
+
+.timer strong {
+    display: block;
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--gold);
+}
+
+.timer span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* КАЛЕНДАРЬ */
+
+.calendar-section {
+    background: var(--cream);
+}
+
+.calendar-card {
+    max-width: 430px;
+    margin: auto;
+    padding: 30px 20px;
+    background: #fffdf9;
+    border: 1px solid var(--light-gold);
+    box-shadow: 0 10px 35px #71533312;
+}
+
+.weekdays, .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+}
+
+.weekdays span {
+    color: var(--gold);
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+.days span {
+    padding: 12px 0;
+    font-size: 16px;
+    border-radius: 50%;
+}
+
+.days .wedding-day {
+    background: var(--gold);
+    color: white;
+    box-shadow: 0 0 15px #ae895566;
+    animation: heartbeat 2s infinite;
+}
+
+.calendar-note {
+    margin-top: 25px;
+    color: var(--gold);
+    font-size: 18px;
+}
+
+/* ЛОКАЦИЯ */
+
+.location-section {
+    background: #eee5d8;
+}
+
+.location-card {
+    max-width: 430px;
+    margin: auto;
+    padding: 45px 20px;
+    background: #fffdf9;
+    border: 1px solid var(--light-gold);
+}
+
+.location-icon {
+    font-size: 45px;
+    color: var(--gold);
+}
+
+.location-card h3 {
+    font-size: 35px;
+    font-weight: 400;
+    color: var(--gold);
+    margin: 15px;
+}
+
+.location-card p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.gold-button {
+    display: inline-block;
+    background: var(--gold);
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: var(--dark);
+}
+
+/* RSVP */
+
+.rsvp-section {
+    background: #f8f4ed;
+}
+
+.rsvp-card {
+    max-width: 450px;
+    margin: auto;
+    padding: 35px 25px;
+    background: #fffdf9;
+    border: 1px solid var(--light-gold);
+    box-shadow: 0 10px 35px #71533312;
+}
+
+.rsvp-description {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+#rsvpForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+#rsvpForm label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 1px;
+}
+
+#rsvpForm input,
+#rsvpForm select,
+#rsvpForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid var(--light-gold);
+    background: #fdfaf5;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: var(--dark);
+    outline: none;
+}
+
+#rsvpForm input:focus,
+#rsvpForm select:focus,
+#rsvpForm textarea:focus {
+    border-color: var(--gold);
+}
+
+#rsvpForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* АКЫРКЫ БӨЛҮМ */
+
+.final-section {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #f8f4ed;
+}
+
+.final-section p {
+    margin-top: 20px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+footer {
+    background: #e9dfd0;
+    padding: 25px;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ТЕЛЕФОН ҮЧҮН */
+
+@media(max-width: 500px) {
+    section {
+        padding: 65px 16px;
+    }
+
+    .hero h1 {
+        font-size: 67px;
+    }
+
+    .timer {
+        gap: 7px;
+    }
+
+    .timer div {
+        min-width: 65px;
+    }
+
+    .calendar-card {
+        padding: 20px 10px;
+    }
+
+    .days span {
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .rsvp-card {
+        padding: 25px 16px;
+    }
+}
