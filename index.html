@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17231d">
+  <title>Абдижалил & Нураида — Үйлөнүү тою</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="intro" id="intro">
+    <div class="intro-card">
+      <div class="intro-line"></div>
+      <p class="eyebrow">СИЗДИ ТОЮБУЗГА ЧАКЫРАБЫЗ</p>
+      <h1>Абдижалил <span>&</span> Нураида</h1>
+      <p class="intro-date">29 · 12 · 2026</p>
+      <button id="openInvitation">ЧАКЫРУУНУ АЧУУ <span>↗</span></button>
+      <div class="intro-line"></div>
+    </div>
+  </div>
+
+  <main id="mainContent" class="hidden">
+
+    <nav class="navbar">
+      <a href="#home" class="brand">A <span>&</span> N</a>
+      <div class="nav-links">
+        <a href="#about">Биз жөнүндө</a>
+        <a href="#date">Күнү</a>
+        <a href="#location">Дарек</a>
+        <a href="#rsvp">Жооп</a>
+      </div>
+      <button class="lang-btn" id="langToggle">RU</button>
+    </nav>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">БИЗДИН ӨЗГӨЧӨ КҮНҮБҮЗ</p>
+        <h1 class="reveal delay-1">Абдижалил <span>&</span><br>Нураида</h1>
+        <div class="hero-divider reveal delay-2"></div>
+        <p class="hero-description reveal delay-2">
+          Жашообуздагы эң бактылуу күндү
+          сиздер менен бирге белгилегибиз келет.
+        </p>
+        <p class="hero-date reveal delay-3">29 ДЕКАБРЬ · 2026</p>
+        <a href="#about" class="scroll-link reveal delay-3">ТӨМӨНКӨ <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="invitation section" id="about">
+      <p class="eyebrow reveal">УРМАТТУУ КОНOКТОР</p>
+      <h2 class="section-title reveal">Сиздерди күтөбүз</h2>
+      <p class="section-text reveal">
+        Сиздерди биздин үйлөнүү тоюбуздун урматтуу коногу
+        болууга чакырабыз. Бул кубанычтуу күнү биз менен
+        бирге болуп, бактыбызга ортоктош болуңуздар!
+      </p>
+      <div class="couple-names reveal">
+        <span>Абдижалил</span>
+        <b>&</b>
+        <span>Нураида</span>
+      </div>
+    </section>
+
+    <section class="hosts section">
+      <div class="hosts-image reveal"></div>
+      <div class="hosts-content reveal">
+        <p class="eyebrow">ТОЙ ЭЭЛЕРИ</p>
+        <h3 class="section-title">Кубаныч <span>&</span> Кундузкан</h3>
+        <p class="section-text">
+          Сиздерди ушул кубанычтуу күндүн
+          күбөсү болууга чакырабыз!
+        </p>
+        <p>
+            Кызыл-Кыя шаары Сумая Гранд рестораны 29-декабрь саат 16:00до кутобуз.
+        </p>
+      </div>
+    </section>
+
+    <section class="date-section section" id="date">
+      <p class="eyebrow reveal">КАЛЕНДАРЫҢЫЗГА БЕЛГИЛЕҢИЗ</p>
+      <h2 class="section-title reveal">Той күнү</h2>
+
+      <div class="date-card reveal">
+        <p>ДЕКАБРЬ</p>
+        <strong>29</strong>
+        <span>ШАЙКЕШ КЕЛГЕН КҮН — 2026</span>
+      </div>
+
+      <div class="calendar reveal">
+        <h3>Декабрь 2026</h3>
+        <div class="calendar-grid calendar-days">
+          <span>Дш</span><span>Шш</span><span>Шр</span>
+          <span>Бш</span><span>Жм</span><span>Иш</span><span>Жк</span>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+      </div>
+
+      <div class="countdown-wrap reveal">
+        <p class="eyebrow">ТОЙГО ЧЕЙИН КАЛГАН УБАКЫТ</p>
+        <div class="countdown" id="countdown">
+          <div><strong id="days">00</strong><span>КҮН</span></div>
+          <div><strong id="hours">00</strong><span>СААТ</span></div>
+          <div><strong id="minutes">00</strong><span>МҮНӨТ</span></div>
+          <div><strong id="seconds">00</strong><span>СЕКУНД</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="location section" id="location">
+      <div class="location-image reveal"></div>
+      <div class="location-content reveal">
+        <p class="eyebrow">ТОЙ ӨТКӨРҮЛҮҮЧҮ ЖАЙ</p>
+        <h2 class="section-title">Сумая Гранд</h2>
+        <p class="section-text">Кызыл-Кыя шаары</p>
+        <a class="gold-button"
+           href="https://www.google.com/maps/search/?api=1&query=Sumaya+Grand+Kyzyl-Kiya"
+           target="_blank" rel="noopener">
+          КАРТАДАН КӨРҮҮ ↗
+        </a>
+      </div>
+    </section>
+
+    <section class="rsvp section" id="rsvp">
+      <p class="eyebrow reveal">СИЗДИН ЖООБУҢУЗДУ КҮТӨБҮЗ</p>
+      <h2 class="section-title reveal">Катышууңузду билдириңиз</h2>
+      <p class="section-text reveal">
+        Тойго келериңизди төмөндөгү форма аркылуу билдирип коюңуз.
+      </p>
+
+      <form id="rsvpForm" class="reveal">
+        <input id="guestName" type="text" placeholder="Атыңыз жана фамилияңыз" required>
+        <select id="attendance" required>
+          <option value="Келем">Келем</option>
+          <option value="Келе албайм">Келе албайм</option>
+        </select>
+        <button type="submit" class="gold-button">ЖООП ЖӨНӨТҮҮ ↗</button>
+      </form>
+    </section>
+
+    <footer>
+      <p class="eyebrow">БИЗДИН БАКТЫБЫЗГА ОРТОКТОШ БОЛУҢУЗ</p>
+      <h2>Абдижалил <span>&</span> Нураида</h2>
+      <p>29 · 12 · 2026</p>
+      <div class="footer-line"></div>
+      <small>Сүйүү менен, Абдижалил & Нураида</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+
+  <audio id="weddingMusic" src="music.mp3" loop></audio>  
+</body>
+</html>
